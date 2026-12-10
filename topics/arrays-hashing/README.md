@@ -42,4 +42,4 @@ for x in nums:
 ## Problems solved
 | Problem | Difficulty | Key trick | Code |
 |---------|-----------|-----------|------|
-| (landing today) | | | |
+| 2295 Replace Elements in an Array | Medium | value→index map; pop keeps invariant exact | [misc/2295-replace-elements-in-an-array](misc/2295-replace-elements-in-an-array/) |
