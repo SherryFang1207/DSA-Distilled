@@ -1,3 +1,5 @@
+import random
+
 import pytest
 
 from replace_elements_in_an_array import Solution
@@ -33,3 +35,4 @@ def test_normal(solve, nums, operations, expected):
 )
 def test_boundary(solve, nums, operations, expected):
     assert solve(list(nums), operations) == expected
+
