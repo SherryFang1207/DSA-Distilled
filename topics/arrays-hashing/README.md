@@ -44,4 +44,5 @@ for x in nums:
 |---------|-----------|-----------|------|
 | 49 Group Anagrams | Medium | canonical key: sorted string, or 26-count tuple via ord() | [foundation/49-group-anagrams](foundation/49-group-anagrams/) |
 | 238 Product of Array Except Self | Medium | prefix/suffix products; zeros kill division | [foundation/238-product-of-array-except-self](foundation/238-product-of-array-except-self/) |
+| 560 Subarray Sum Equals K | Medium | prefix + frequency map; seed {0: 1} | [advanced/560-subarray-sum-equals-k](advanced/560-subarray-sum-equals-k/) |
 | 2295 Replace Elements in an Array | Medium | value→index map; pop keeps invariant exact | [misc/2295-replace-elements-in-an-array](misc/2295-replace-elements-in-an-array/) |
