@@ -42,4 +42,5 @@ for x in nums:
 ## Problems solved
 | Problem | Difficulty | Key trick | Code |
 |---------|-----------|-----------|------|
+| 49 Group Anagrams | Medium | canonical key: sorted string, or 26-count tuple via ord() | [foundation/49-group-anagrams](foundation/49-group-anagrams/) |
 | 2295 Replace Elements in an Array | Medium | value→index map; pop keeps invariant exact | [misc/2295-replace-elements-in-an-array](misc/2295-replace-elements-in-an-array/) |
