@@ -9,7 +9,7 @@ cold, advanced = frequent Medium/Hard variants, misc = catch-all (deprioritized)
 ## Foundation
 - [ ] 1 Two Sum (Easy) — complement lookup; the hash-map template
 - [ ] 242 Valid Anagram (Easy) — frequency counting
-- [ ] ★ 49 Group Anagrams (Medium) — canonical key design (sorted / count tuple)
+- [x] ★ 49 Group Anagrams (Medium) — canonical key design (sorted / count tuple)
 - [ ] ★ 238 Product of Array Except Self (Medium) — prefix/suffix, no division
 - [ ] 125 Valid Palindrome (Easy) — converging pointers + filtering
 - [ ] ★ 167 Two Sum II (Medium) — sorted two pointers, O(1) space
