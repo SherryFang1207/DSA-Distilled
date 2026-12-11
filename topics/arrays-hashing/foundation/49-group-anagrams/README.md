@@ -12,5 +12,5 @@ canonical key; bucket strings by key in a hash map, return the buckets.
   boundary cases, parametrized over both solutions.
 
 ## Tricks used
-- [Letter counting with ord()](../../../../tricks/char-counting-with-ord.md) —
+- [Unicode code points (ord/chr)](../../../../tricks/unicode-code-points.md) —
   `ord(char) - ord("a")` maps 'a'..'z' to 0..25 for fixed-size count arrays.
