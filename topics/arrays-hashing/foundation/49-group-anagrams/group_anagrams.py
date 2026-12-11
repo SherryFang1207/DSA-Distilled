@@ -16,7 +16,7 @@ Solution 2 (optimization): a 26-entry letter-count tuple.
     "eat" -> (1, 0, 0, 0, 1, ..., 1, 0). Avoids the sort.
     Time O(N * K), space O(N * K).
     Trick used: ord(char) - ord("a") maps 'a'..'z' to 0..25.
-    See ../../../../tricks/char-counting-with-ord.md
+    See ../../../../tricks/unicode-code-points.md
 
 Interview note: state Solution 1 first (correct + clear), then offer
 Solution 2 as the optimization and name its assumption (lowercase a-z
