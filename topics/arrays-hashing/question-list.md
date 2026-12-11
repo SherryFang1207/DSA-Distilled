@@ -21,7 +21,7 @@ cold, advanced = frequent Medium/Hard variants, misc = catch-all (deprioritized)
 - [ ] 11 Container With Most Water (Medium) — converging pointers, greedy move
 - [ ] ★ 347 Top K Frequent Elements (Medium) — bucket sort vs heap trade-off
 - [ ] 128 Longest Consecutive Sequence (Medium) — set + sequence-start check, O(n)
-- [ ] 560 Subarray Sum Equals K (Medium) — prefix sum + hash map counting
+- [x] 560 Subarray Sum Equals K (Medium) — prefix sum + hash map counting
 - [ ] 424 Longest Repeating Character Replacement (Medium) — window validity via max frequency
 - [ ] 567 Permutation in String (Medium) — fixed window frequency match (alt: 438)
 - [ ] 36 Valid Sudoku (Medium) — multi-constraint hash tracking
