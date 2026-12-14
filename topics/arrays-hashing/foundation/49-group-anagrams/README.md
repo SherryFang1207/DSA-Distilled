@@ -14,3 +14,4 @@ canonical key; bucket strings by key in a hash map, return the buckets.
 ## Tricks used
 - [Unicode code points (ord/chr)](../../../../tricks/unicode-code-points.md) —
   `ord(char) - ord("a")` maps 'a'..'z' to 0..25 for fixed-size count arrays.
+- [Python equality, canonicalization & hashability](../../../../tricks/python-equality-canonicalization-hashability.md) — why the canonical key must be hashable, and `==` vs `is`.
